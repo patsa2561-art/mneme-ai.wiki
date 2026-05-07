@@ -1,9 +1,41 @@
-# The Mneme Command Tour — every command, told as a story
+# 📚 The Mneme Command Tour — every command, told as a story
 
-> Mneme has **40+ commands**. Memorizing a list is exhausting.
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+### 🚪 Browse by category
+*Tier 1 · Forensics · Quant · Insights · Audit · MCP*<br/>
+[Jump to at-a-glance reference ↓](#all-commands--at-a-glance-reference)
+
+</td>
+<td align="center" width="34%">
+
+### 🗺 Browse by user journey
+*Day 0 → Day 12 — what you'd reach for and when*<br/>
+[Start at Day 0 ↓](#day-0--how-do-i-start)
+
+</td>
+<td align="center" width="33%">
+
+### 🌟 Featured
+**`mneme audit`** — the AI-session trust certificate<br/>
+[Jump to Day 11 ↓](#day-11--compliance--ai-session-audit)
+
+</td>
+</tr>
+</table>
+
+</div>
+
+═══════════════════════════════════════════════════════════════════════════════
+
+> Mneme has **50+ commands**. Memorizing a list is exhausting.
 > Reading them as workflows is not.
 >
-> This page walks you through every command in the order you'd actually reach for them, organized by the question you're trying to answer.
+> This page walks you through every command in the order you'd actually reach for them, organized by the question you're trying to answer. Every example is copy-paste ready.
 
 ═══════════════════════════════════════════════════════════════════════════════
 
@@ -112,8 +144,7 @@ mneme regret --window-days 7
 
 ═══════════════════════════════════════════════════════════════════════════════
 
-## Day 4 — *"What is haunting my repo?"*  ✨ v0.11.0
-
+## Day 4 — *"What is haunting my repo?"*
 ```bash
 mneme ghost --top 5
 ```
@@ -136,8 +167,7 @@ mneme ghost --top 5
 
 ═══════════════════════════════════════════════════════════════════════════════
 
-## Day 5 — *"Tell me the story of this file"*  ✨ v0.11.0
-
+## Day 5 — *"Tell me the story of this file"*
 ```bash
 mneme time-machine src/auth/session.ts
 ```
@@ -171,8 +201,7 @@ mneme paradox                       # find architectural flip-flops (A → B →
 
 ═══════════════════════════════════════════════════════════════════════════════
 
-## Day 6 — *"Will this change be regretted?"*  ✨ v0.11.0
-
+## Day 6 — *"Will this change be regretted?"*
 Before you write the code:
 
 ```bash
@@ -266,12 +295,31 @@ mneme genius "how does our auth work?"  # multi-step LLM agent
 
 ═══════════════════════════════════════════════════════════════════════════════
 
-## Day 11 — *"Compliance + audit"*
+## Day 11 — *"Compliance + AI Session Audit"*
+
+> **The day the AI commits start arriving — and you need the homework graded.**
 
 ```bash
+# ─── vendor-neutral AI Session Audit ───────────────────────────────────
+#  Works with Claude Code · Cursor · Codex · Devin · Sweep · Aider · Copilot
+#  Every AI-driven commit gets a 5-axis trust certificate.
+
+mneme audit --baseline                # snapshot behavior BEFORE letting an AI loose
+#   → AI does its work →
+mneme audit --trace                   # diff + AI vendor detection
+mneme audit --verify                  # narrative vs reality (Leviathan-style)
+mneme audit --certify                 # 5-axis pass/warn/fail · CI-friendly exit code
+mneme audit --watch --interval 60     # continuous CI gate
+mneme audit --report --out audit.md   # markdown audit trail (SOX / SOC2)
+
+# ─── classic compliance primitives ─────────────────────────────────────
 mneme ledger --since 2025-01-01       # tamper-evident audit log (SOX/SOC2)
 mneme conscience packages/payments    # risk-score a PR against history
 ```
+
+**The five axes `--certify` checks:** behavioral parity · API contract drift · test pass rate · perf regression · AI narrative match. Plus forensic axes (TIME / FILES / STYLE / SIZE).
+
+→ **[Full positioning + 6 modes + CI integration → AI-Session-Audit](AI-Session-Audit)**
 
 ═══════════════════════════════════════════════════════════════════════════════
 
@@ -305,25 +353,166 @@ mneme manifesto                        # the full canon
 
 ═══════════════════════════════════════════════════════════════════════════════
 
-## All commands — at-a-glance reference
+## 📖 Every command in plain English
 
-### Tier 1 — Essentials (always visible)
-`init` · `doctor` · `index` · `status` · `ask` · `why` · `mcp` · `wisdom`
+> 💡 Each command supports `--help` for usage notes.<br/>
+> 🎯 Read each row as: **"Use this when…"** — find your need in the right column, copy the command on the left.
 
-### Insights — the killer commands
-`who-knows` · `decisions` · `stack-trace` · `story` · `dream` · `chat` · `regret` · `bus-factor` · `paradox` · `commit-coach` · `crystal-ball` · **`time-machine`** ✨ · **`premortem`** ✨ · **`ghost`** ✨
+### 🚀 Setup & maintenance — *one-time things*
 
-### Phase 2-3 — Semantic + correlation
-`entities` · `clones` · `correlate` · `blast` · `palimpsest` · `conscience`
+| Command | Use this when… | Example |
+|---|---|---|
+| `init` | You just installed Mneme in a repo for the first time | `mneme init` |
+| `doctor` | Something feels off — checks Ollama / OpenAI / hardware in 2 seconds | `mneme doctor` |
+| `setup-free` | You want full Q&A but don't want to pay — 30-sec wizard for free Ollama / Groq / OpenRouter | `mneme setup-free` |
+| `upgrade` | Update Mneme without npm cache headaches | `mneme upgrade` |
+| `index` | Build (or refresh) the memory from git history — *secrets auto-redacted* | `mneme index` |
+| `status` | Confirm the index is up to date with HEAD | `mneme status` |
 
-### Sprint 5 — Quant
-`drawdown` · `alpha` · `backtest` · `black-swan` · `insider-trading` · `moneyball` · `greek` · `correlation-matrix` · `implied-volatility` · `tax-loss-harvest`
+### 🧠 Daily use — *the commands you'll reach for every day*
 
-### Wisdom Mutant Engine
-`feedback` · `calibrate` · `adapt` · `teach` · `genius`
+| Command | Use this when… | Example |
+|---|---|---|
+| `ask` | You want a cited answer about your own repo | `mneme ask "why does payment.ts use try/catch?"` |
+| `why` | You want to know who wrote a line + why + similar commits | `mneme why src/auth.ts:47` |
+| `do` | You'd rather describe the goal — Mneme picks the right command(s) for you | `mneme do "find security issues"` |
+| `mcp` | Plug Mneme into Claude Code / Cursor / Codex / Continue as a tool | `mneme mcp` |
+| `wisdom` | Want a short meditation from the Mneme manifesto | `mneme wisdom -n 5` |
+| `manifesto` | Read the full canon — every meditation, in order | `mneme manifesto` |
 
-### WILD
-`heal` · `echo` · `runaway` · `mirror` · `rumor` · `fossil` · `ledger`
+### 📦 Memory compression — *fit your whole repo into one LLM prompt*
+
+| Command | Use this when… | Example |
+|---|---|---|
+| `htc-build` | One-time: compress every commit + cluster + memoir into LLM-ready cache (~10× smaller) | `mneme htc-build` |
+| `htc-stats` | Check coverage + how much you compressed (raw vs cached tokens) | `mneme htc-stats` |
+
+### 👥 People analytics — *what GitHub cannot see*
+
+> Six commands that surface patterns hiding under your contributors view. Plus the flagship `nervous-system` PDF report combining them all.<br/>
+> → **[Full positioning → People-Analytics](People-Analytics)** · **[Flagship PDF → Mneme-Nervous-System](Mneme-Nervous-System)**
+
+| Command | Use this when… | Example |
+|---|---|---|
+| `telepathy` | Find author pairs who never co-author but rhyme behaviorally — *invisible teams* | `mneme telepathy --top 10` |
+| `atrophy` | Knowledge-half-life clock — who still remembers what? *(Ebbinghaus decay)* | `mneme atrophy alice@bank.com` |
+| `nemesis` | Pairs whose work consistently rewrites each other's *(engineering friction, defamation-safe framing)* | `mneme nemesis` |
+| `promise` | Promise-debt ledger — every "I'll fix this later" / TODO across commits + PRs | `mneme promise --status stale` |
+| `influence` | Cultural alphas — PageRank of pattern adoption *(volume-independent)* | `mneme influence --top 10` |
+| `lineage <target>` | Semantic ownership — whose interpretation of whose intent is in this code now? | `mneme lineage src/auth.ts` |
+| `passport [author]` | One engineer's full dossier — DNA + expertise + telepathic teammates + influence + atrophy. Outputs HTML / PDF. | `mneme passport alice@ --html report.html` |
+| **`nervous-system`** | **The flagship.** Combined report: passports + telepathy + atrophy + influence + neuroanatomy. HTML or PDF. | `mneme nervous-system --pdf board.pdf` |
+
+### 🛡 AI Session Audit — *the trust certificate for every AI-driven commit*
+
+> Vendor-neutral. Works with Claude Code · Cursor · Codex · Devin · Sweep · Aider · Copilot — any AI ending up in `git log`.
+
+| Command | Use this when… | Example |
+|---|---|---|
+| `audit --baseline` | About to let an AI loose on your repo — snapshot behavior first | `mneme audit --baseline` |
+| `audit --trace` | After AI worked — see what it did + which AI did it | `mneme audit --trace` |
+| `audit --verify` | Check whether the AI's commit message matches the actual diff | `mneme audit --verify` |
+| `audit --certify` | Final 5-axis pass/fail trust cert — CI-friendly exit code | `mneme audit --certify` |
+| `audit --watch` | Continuous CI gate — re-runs every N seconds | `mneme audit --watch --interval 60` |
+| `audit --report` | Markdown audit trail for compliance (SOX / SOC2) | `mneme audit --report --out audit.md` |
+
+→ **[Full positioning + 5 axes + CI integration → AI-Session-Audit](AI-Session-Audit)**
+
+### 🔒 Pre-commit safety — *catch problems before they're committed*
+
+| Command | Use this when… | Example |
+|---|---|---|
+| `guard --install` | Install once → every `git commit` runs anomaly + vuln + secret-redaction checks (<300ms) | `mneme guard --install` |
+| `guardian` | Run a 24/7 self-healing engine — diagnose weaknesses + auto-fix safe items | `mneme guardian --watch --apply` |
+| `watch` | 24/7 daemon: re-index on commit, calibrate hourly, self-eval daily | `mneme watch` |
+
+### 🔬 Forensics — *applied forensic science for code*
+
+| Command | Use this when… | Example |
+|---|---|---|
+| `forensics match` | "Did Alice really write this commit?" — gives a likelihood ratio + verdict | `mneme forensics match HEAD alice@bank.com` |
+| `forensics attribute` | "Who most-likely wrote this commit?" — ranks all candidates | `mneme forensics attribute` |
+| `forensics vulns` | "What security holes are hiding in our history?" — CWE-aligned scan | `mneme forensics vulns` |
+| `forensics anomaly` | "Is any commit suspicious?" — insider-threat / credential-compromise detector | `mneme forensics anomaly` |
+
+### 💎 Insights & storytelling — *understand a repo at a glance*
+
+| Command | Use this when… | Example |
+|---|---|---|
+| `time-machine <file>` | Want a file's life story as eras (birth → rewrite → firefight → plateau) | `mneme time-machine src/auth.ts` |
+| `premortem` | Considering a change — predict regret risk grounded in your repo's failure history | `mneme premortem "swap event-bus library"` |
+| `ghost` | Surface ghost code — half-finished features, stale TODOs, files born and forgotten | `mneme ghost` |
+| `dna [author]` | Extract a contributor's portable fingerprint (style, hours, file affinity) | `mneme dna alice@bank.com` |
+| `drift` | Visualize topical drift — features → refactors → firefights → polish over time | `mneme drift` |
+| `chronicle` | Auto-generate a chaptered narrative documentary of the repo | `mneme chronicle` |
+| `oracle` | Predict next-window co-edits + author collisions on the same file | `mneme oracle` |
+| `constellation` | Graph view of the repo — files as stars, authors as orbitals, commits as edges | `mneme constellation` |
+| `cluster` | Find topic islands — semantic clustering of commit messages | `mneme cluster` |
+| `network` | Author network — who collaborates with whom (co-edit + co-time + co-topic) | `mneme network` |
+| `manage` | Engineering management dashboard — health, succession, skill matrix, trajectory | `mneme manage` |
+| `export-bundle` | One bundle: DNA + drift + chronicle + oracle + constellation + clusters + network + manage + ghost | `mneme export-bundle` |
+| `who-knows <topic>` | Find the people most likely to know about a topic | `mneme who-knows "rate limiting"` |
+| `decisions` | Auto-extract architectural decisions (ADRs) from commit history | `mneme decisions` |
+| `stack-trace` | Paste an error / stack trace, get historical context for each frame | `mneme stack-trace` |
+| `story <topic>` | Narrate the evolution of a topic across acts (with optional LLM polish) | `mneme story "rate-limiting"` |
+| `dream` | Speculative ideas grounded in your codebase patterns | `mneme dream` |
+| `chat` | Multi-turn conversational REPL over your repo's history | `mneme chat` |
+| `regret` | Surface commits that were shipped and immediately fixed/reverted | `mneme regret` |
+| `bus-factor` | Identify single-point-of-knowledge holders + pairing recommendations | `mneme bus-factor` |
+| `paradox` | Detect architectural flip-flops — decisions reversed over time | `mneme paradox` |
+| `commit-coach` | Pre-commit AI partner — message, reviewers, scope, past warnings | `mneme commit-coach` |
+| `crystal-ball` | Predict CI / follow-up failure probability before you push | `mneme crystal-ball` |
+| `genius <question>` | AI agent — plans + runs multi-step Mneme workflows for hard questions | `mneme genius "is auth getting safer or worse?"` |
+| `teach <target>` | Explain a folder or file in plain language (layer classification + LLM summary) | `mneme teach src/auth/` |
+| `entities` | Parse + embed every function / class / type in tracked TS/JS files | `mneme entities` |
+| `clones` | Find semantic clones — functions doing the same thing with different names | `mneme clones` |
+| `correlate` | Correlate incidents (PagerDuty / manual JSON) with commits | `mneme correlate incidents.json` |
+| `palimpsest <target>` | Render the causal chain of a single line of code | `mneme palimpsest src/x.ts:42` |
+| `blast <commit>` | Predict incidents likely to follow shipping a commit (blast radius) | `mneme blast HEAD` |
+
+### 📊 Quant — *Wall-Street ideas applied to engineering data*
+
+| Command | Use this when… | Example |
+|---|---|---|
+| `drawdown` | Find the worst losing streaks — periods of pure firefighting | `mneme drawdown` |
+| `alpha` | Per-author "alpha" — Kelly-criterion allocation across tech-debt items | `mneme alpha` |
+| `backtest` | Validate any binary predictor against historical outcomes | `mneme backtest` |
+| `black-swan` | Tail-risk scan — rare but catastrophic file patterns | `mneme black-swan` |
+| `insider-trading` | Authors who repeatedly fix bugs they introduced themselves | `mneme insider-trading` |
+| `moneyball` | Undervalued contributors — high impact, low LOC volume | `mneme moneyball` |
+| `greek` | Codebase Greeks (Δ Γ Θ) — sensitivity analysis across files | `mneme greek` |
+| `correlation-matrix` | Hidden behavioral coupling between files (no static deps needed) | `mneme correlation-matrix` |
+| `implied-volatility` | Project chaos predicted from commit-message tone | `mneme implied-volatility` |
+| `tax-loss-harvest` | Dead-code candidates — delete to offset technical debt | `mneme tax-loss-harvest` |
+
+### 📋 Compliance & Wisdom Mutant — *the engine that gets better with use*
+
+| Command | Use this when… | Example |
+|---|---|---|
+| `ledger` | Tamper-evident audit log (SOX / SOC2) | `mneme ledger --since 2025-01-01` |
+| `conscience [files]` | Review co-pilot — risk-score a PR against your repo's own history | `mneme conscience packages/payments` |
+| `feedback <id> <vote>` | Tell Mneme an answer was helpful (`up`) or wrong (`down`) | `mneme feedback abc1234 up` |
+| `calibrate` | Re-tune search knobs against accumulated feedback | `mneme calibrate` |
+| `adapt` | Let Mneme inspect this repo and recommend the next 1–3 commands | `mneme adapt` |
+
+### 🎨 Specialty (WILDs) — *niche, but each saves real time*
+
+| Command | Use this when… | Example |
+|---|---|---|
+| `heal` | Synthesize WHY notes for commits with poor messages — turns bad history into searchable memory | `mneme heal` |
+| `echo` | Find past incidents that resemble the current one | `mneme echo "production 500s spiked"` |
+| `runaway` | Files that have grown silently across many commits — leak indicator | `mneme runaway` |
+| `mirror` | Onboarding dossier — 5 PRs, 3 people, 2 incidents tailored to a topic | `mneme mirror "payments"` |
+| `rumor` | Tribal phrases mentioned in commits but no doc explains | `mneme rumor` |
+| `fossil` | Files deleted from HEAD but still alive in git history (ghost code) | `mneme fossil` |
+
+### 🗂 Meta
+
+| Command | Use this when… |
+|---|---|
+| `advanced` | List every command grouped by phase (the hidden ones too) |
+| `--help` after any command | Show options + flags for that one command |
+| **VS Code extension** | You'd rather see Mneme inline above the function — Atrophy Lens, sidebar, audit badge. See [[VS-Code-Extension]]. |
 
 ═══════════════════════════════════════════════════════════════════════════════
 

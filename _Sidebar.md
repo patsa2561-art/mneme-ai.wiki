@@ -1,14 +1,38 @@
-### 🚀 Start
+### 🚪 Start here
 - [[Home]]
 - [[Quickstart]]
 - [[Installation]]
 - [[Configuration]]
+- [[MCP-Integration]]
 
-### ✨ Innovations
-- [[Innovations]]
-- [[Novel-Algorithms]]
-- [[Guardian]]
-- [[Forensic-Code-Science]]
+### 🧠 The brain (5 lobes)
+- [[Hierarchical-Memory]] · *compression-as-storage*
+- [[Speculative-Reasoning]] · *streaming + verify + DDTree*
+- [[Super-Pipeline]] · *MPE eigentrust + superscalar*
+- [[Guardian]] · *self-healing daemon*
+- [[Forensic-Code-Science]] · *Bayesian + CWE*
+- [[Smart-Dispatcher]] · *talk to Mneme*
+
+### 🎓 Manifesto
+- [[AI-Teacher]] · *the library, not the librarian*
+- [[AI-Session-Audit]] · *every AI commit gets a trust certificate*
+
+### 👥 People analytics
+- [[People-Analytics]] · *what GitHub cannot see*
+- [[Mneme-Nervous-System]] · *the flagship PDF report*
+- [[Web-Dashboard]] · *🌐 live demo + drop-zone*
+
+### 🔌 Integrations
+- [[Integrations]] · *GitHub · GitLab · Bitbucket · CircleCI · Jenkins*
+- [[Public-API]] · *@mneme-ai/core/public — the stable surface*
+
+### 📝 Editors
+- [[VS-Code-Extension]] · *Atrophy Lens · sidebar · audit badge*
+
+### 💎 The Frontier
+- [[The-Frontier]] · *23 world-firsts*
+- [[Innovations]] · *deep-dive every command*
+- [[Novel-Algorithms]] · *TDWE / RACB / ADS / CGAR*
 
 ### 📚 Commands
 - [[Command-Tour]]
@@ -17,12 +41,12 @@
 
 ### 🍳 Practical
 - [[Recipes]]
-- [[MCP-Integration]]
 
 ### 🛠 Reference
 - [[Privacy]]
 - [[FAQ]]
 - [[Troubleshooting]]
+- [[Releases]]
 
 ### 🌐 Project
 - [GitHub](https://github.com/patsa2561-art/mneme-ai)
